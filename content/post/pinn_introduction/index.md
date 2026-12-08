@@ -20,17 +20,17 @@ Deep Learning 所訓練的東西其實就是 Neural Network (神經網路)，只
 
 對 Neural Network 最基本的理解是它是一個長得像下圖這樣的函數
 
-![Neural Network from tikz.net](https://i.ibb.co/Wvm980x8/neural-networks-004.png)
+![Neural Network by Izaak Neutelings on tikz.net](https://i.ibb.co/Wvm980x8/neural-networks-004.png)
 
 而每個神經元 (也就是上圖看到一個一個圓圓的東西) 所作的運算呢，是將上一層的神經元的輸出做線性運算後，通過一個非線性函數 (activation function，激活函數) ，並輸出到下一層。如下圖所示
 
-![Perceptron operation from tikz.net](https://i.ibb.co/S74N62gG/neural-networks-009.png)
+![Perceptron operation by Izaak Neutelings on tikz.net](https://i.ibb.co/S74N62gG/neural-networks-009.png)
 
 可以注意到線性運算的 $W$ 矩陣及 $b$ 向量並不是函數的輸入，在實務上也並非一組給定的常數，而是一堆未知參數，這使得神經網路具有"彈性"，可以變成任意的函數。而我們通常令這樣的未知參數所形成的向量為 $\theta$ 。
 
 ## 物理條件 -- 以 Lid-driven cavity 為例
 
-![Lid-driven cavity by LaminarHurricane from wikipedia](https://i.ibb.co/pjQFSfdf/Lid-driven-cavity-schematic.jpg)
+![Lid-driven cavity by LaminarHurricane on wikipedia](https://i.ibb.co/pjQFSfdf/Lid-driven-cavity-schematic.jpg)
 
 上圖是一個 CFD (Computational Fluid Dynamics) 中常見的題目，其條件為上壁以等速 $U$ 向右移動，其他的邊界固定 (無滑移條件 / No-slip condition，$u=0, v=0$) 。我們希望模擬、計算出在這樣的條件下，裡面的每一點的速度與壓力為何。
 
