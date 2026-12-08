@@ -14,3 +14,12 @@ hasCJKLanguage = false
 
 # Change it to your Disqus shortname before using
 disqusShortname = "manabu7696"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
